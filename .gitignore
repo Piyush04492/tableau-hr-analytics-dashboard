@@ -1,0 +1,9 @@
+# Tableau logs and temporary files
+    Logs/
+    *.log
+    *.tmp
+    
+    # Exclude data extracts and packaged workbooks (optional but recommended)
+    *.hyper
+    *.tde
+    *.twbx
